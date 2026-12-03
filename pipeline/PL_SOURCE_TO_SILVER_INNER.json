@@ -144,7 +144,7 @@
 					"notebookPath": "/caresync-repo/caresync-adb-repo/Landing_to_Bronze",
 					"baseParameters": {
 						"source_system": {
-							"value": "@activity('Read Table Details').output.firstRow.sourcs_system",
+							"value": "@activity('Read Table Details').output.firstRow.source_system",
 							"type": "Expression"
 						},
 						"table_name": {
